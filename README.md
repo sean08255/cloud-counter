@@ -55,4 +55,4 @@ Barcode scanning, printed receipts, cash count per shift, and customer tabs (uta
 
 Built with React, TypeScript, Hono and SQLite, with help from AI coding tools.
 
-The Red Hat Display and Red Hat Text fonts are used under the SIL Open Font License (see `FONT-LICENSE.txt`).
+The Red Hat Display and Red Hat Text fonts are used under the SIL Open Font License (see `web/public/red-hat-fonts.txt`).
